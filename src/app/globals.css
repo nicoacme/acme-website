@@ -1,26 +1,57 @@
 @import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap');
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #000000;
+  --foreground: #ffffff;
+  --matrix-primary: #00ff41;
+  --matrix-secondary: #00cc33;
+  --matrix-dark: #001a0a;
+  --matrix-glow: #00ff4180;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  /* Matrix color scale */
+  --color-matrix-50: #f0fff4;
+  --color-matrix-100: #dcfce7;
+  --color-matrix-200: #bbf7d0;
+  --color-matrix-300: #86efac;
+  --color-matrix-400: #4ade80;
+  --color-matrix-500: var(--matrix-primary);
+  --color-matrix-600: var(--matrix-secondary);
+  --color-matrix-700: #15803d;
+  --color-matrix-800: #166534;
+  --color-matrix-900: var(--matrix-dark);
+  --color-matrix-950: #052e16;
+  --color-matrix-glow: var(--matrix-glow);
+
+  /* Typography */
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-sans: var(--font-body);
+
+  /* Spacing scale */
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 0.75rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+  --spacing-2xl: 3rem;
+  --spacing-3xl: 4rem;
+
+  /* Border radius */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-body);
+  line-height: 1.6;
 }
